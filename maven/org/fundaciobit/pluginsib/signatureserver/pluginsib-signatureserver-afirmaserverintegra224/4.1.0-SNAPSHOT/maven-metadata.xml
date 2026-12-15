@@ -5,20 +5,20 @@
   <version>4.1.0-SNAPSHOT</version>
   <versioning>
     <snapshot>
-      <timestamp>20251013.093603</timestamp>
+      <timestamp>20261215.112606</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
-    <lastUpdated>20251013093603</lastUpdated>
+    <lastUpdated>20261215112606</lastUpdated>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>4.1.0-20251013.093603-1</value>
-        <updated>20251013093603</updated>
+        <value>4.1.0-20261215.112606-1</value>
+        <updated>20261215112606</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>4.1.0-20251013.093603-1</value>
-        <updated>20251013093603</updated>
+        <value>4.1.0-20261215.112606-1</value>
+        <updated>20261215112606</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
