@@ -5,15 +5,15 @@
   <version>4.1.0-SNAPSHOT</version>
   <versioning>
     <snapshot>
-      <timestamp>20251013.093130</timestamp>
+      <timestamp>20261215.112115</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
-    <lastUpdated>20251013093130</lastUpdated>
+    <lastUpdated>20261215112115</lastUpdated>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>4.1.0-20251013.093130-1</value>
-        <updated>20251013093130</updated>
+        <value>4.1.0-20261215.112115-1</value>
+        <updated>20261215112115</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
